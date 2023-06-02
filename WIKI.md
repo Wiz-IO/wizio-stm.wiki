@@ -18,7 +18,7 @@ Default value: -Os
 ## custom_STM32CP ( uploader )
 Change path to STM32_Programmer_CLI (exe)<br>
 Default value: C:/Program Files/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin/STM32_Programmer_CLI
-<br>is selected with **upload_protocol = stlink** ( is default )
+<br>is selected with **upload_protocol = stlink** ( Default value )
 
 ## custom_STM32LC ( uploader )
 Change path to ST-LINK_CLI (exe)<br>
