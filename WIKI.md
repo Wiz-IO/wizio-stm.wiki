@@ -7,8 +7,10 @@ Change ELF, HEX, BIN name<br>
 default: APPLICATION
 
 ## custom_linker
-Change Linker Script<br>default Project/stm/xxxxx_FLASH.ld
-## custom_optimization = -0x
+Change Linker Script<br>
+default: Project/stm/xxxxx_FLASH.ld
+
+## custom_optimization = -0?
 
 ## custom_STM32LC ( uploader )
 Change path to ST-LINK_CLI (exe)<br>
