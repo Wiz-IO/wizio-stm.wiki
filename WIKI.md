@@ -3,7 +3,7 @@
 ## PROJECT INI SETTINGS
 
 ## custom_name
-Change ELF, HEX, BIN name<br>
+Change ELF, HEX, BIN filename<br>
 Default value: APPLICATION
 
 ## custom_linker
