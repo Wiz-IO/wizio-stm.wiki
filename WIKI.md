@@ -3,7 +3,8 @@
 ## Project INI Settins
 
 ## custom_name
-Change ELF, HEX, BIN name<br>default APPLICATION
+Change ELF, HEX, BIN name<br>
+default: APPLICATION
 
 ## custom_linker
 Change Linker Script<br>default Project/stm/xxxxx_FLASH.ld
@@ -11,8 +12,8 @@ Change Linker Script<br>default Project/stm/xxxxx_FLASH.ld
 
 ## custom_STM32LC
 Change path to ST-LINK_CLI (exe)<br>
-default C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/ST-LINK_CLI
+default: C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/ST-LINK_CLI
 
 ## custom_STM32CP
 Change STM32_Programmer_CLI (exe)<br>
-default C:/Program Files/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin/STM32_Programmer_CLI
+default: C:/Program Files/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin/STM32_Programmer_CLI
