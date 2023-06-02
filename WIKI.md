@@ -10,10 +10,10 @@ default: APPLICATION
 Change Linker Script<br>default Project/stm/xxxxx_FLASH.ld
 ## custom_optimization = -0x
 
-## custom_STM32LC
+## custom_STM32LC ( uploader )
 Change path to ST-LINK_CLI (exe)<br>
 default: C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/ST-LINK_CLI
 
-## custom_STM32CP
+## custom_STM32CP ( uploader )
 Change STM32_Programmer_CLI (exe)<br>
 default: C:/Program Files/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin/STM32_Programmer_CLI
