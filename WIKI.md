@@ -6,7 +6,7 @@
 Change ELF, HEX, BIN name<br>default APPLICATION
 
 ## custom_linker
-Change Linker Script<br>default from Project/stm/xxxxx_FLASH.ld
+Change Linker Script<br>default Project/stm/xxxxx_FLASH.ld
 ## custom_optimization = -0x
 
 ## custom_STM32LC
