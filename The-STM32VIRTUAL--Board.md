@@ -14,9 +14,9 @@ custom_cortex       = -mcpu=cortex-m3, -mthumb
 custom_ram_size     = 8192
 custom_rom_size     = 131072
 
-;custom_jlink_device   = TODO
 ;custom_openocd_target = TODO
 ;custom_svd_path       = TODO
+;custom_jlink_device   = TODO
 ```
 
 ## custom_section      = STM32F1
@@ -42,8 +42,8 @@ Chip FLASH size ( see LD script )
 
 <hr>
 
-## TODO custom_jlink_device = ?
 ## TODO custom_openocd_target = ?
 ## TODO custom_svd_path = ?
+## TODO custom_jlink_device = ?
 
 ## [EXAMPLE](https://github.com/Wiz-IO/wizio-stm/blob/main/examples/TEST-VIRTUAL/platformio.ini#L16)
