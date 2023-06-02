@@ -14,6 +14,13 @@ custom_rom_size     = 131072
 ```
 
 ## custom_section      = STM32F1
+used to select/include the HAL drivers<br>
+custom_subsection + xx_HAL_Driver ... [STM32F1xx_HAL_Driver](https://github.com/Wiz-IO/framework-wizio-stm/tree/main/Drivers)
+
 ## custom_subsection   = STM32F100xB
+
+
 ## custom_mcu          = STM32F100RBTx
+
+
 ## custom_cortex       = -mcpu=cortex-m3, -mthumb
