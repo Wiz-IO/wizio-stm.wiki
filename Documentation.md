@@ -1,6 +1,6 @@
 
 ## PROJECT INI SETTINGS
-Common Settings
+Common ( optional  ) Settings
 
 ## custom_name
 Change ELF, HEX, BIN filename<br>
