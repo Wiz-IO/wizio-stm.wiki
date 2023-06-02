@@ -16,7 +16,7 @@ Default value: Project/stm/xxxxx_FLASH.ld
 Default value: -Os
 
 ## custom_STM32CP ( uploader )
-Change STM32_Programmer_CLI (exe)<br>
+Change path to STM32_Programmer_CLI (exe)<br>
 Default value: C:/Program Files/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin/STM32_Programmer_CLI
 <br>is selected with **upload_protocol = stlink** ( is default )
 
