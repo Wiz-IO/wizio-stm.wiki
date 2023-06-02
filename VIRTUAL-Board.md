@@ -25,4 +25,4 @@ Used to select Linker Script<br>
 [STM32F100R8Tx_FLASH.ld](https://github.com/Wiz-IO/wizio-stm/blob/main/examples/TEST-STM32F100R8T6B/stm/STM32F100R8Tx_FLASH.ld)
 
 ## custom_cortex       = -mcpu=cortex-m3, -mthumb
-Separated by a comma
+Separated by a comma, including setting for float point core as -mfpu=fpv4-sp-d16, -mfloat-abi=hard ... etc if exists
