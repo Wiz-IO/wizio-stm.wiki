@@ -12,7 +12,7 @@ Default value: APPLICATION<br>
 Change Linker Script<br>
 Default value: Project/stm/xxxxx_FLASH.ld
 
-## custom_optimization = -0?
+## custom_optimization
 Default value: -Os
 
 ## custom_STM32CP ( uploader )
