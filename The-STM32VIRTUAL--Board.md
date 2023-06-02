@@ -1,4 +1,4 @@
-# VIRTUAL Board
+
 ST have too many microcontrolers, so use **STM32VIRTUAL Board** Board<br> if I don't have predefined boards<br>
 and add the following settings to the **Project INI**<br>
 _The values can be found in the **makefile** and the linker script_
