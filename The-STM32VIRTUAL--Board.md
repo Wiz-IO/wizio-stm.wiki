@@ -13,6 +13,10 @@ custom_cortex       = -mcpu=cortex-m3, -mthumb
 
 custom_ram_size     = 8192
 custom_rom_size     = 131072
+
+;custom_jlink_device   = TODO
+;custom_openocd_target = TODO
+;custom_svd_path       = TODO
 ```
 
 ## custom_section      = STM32F1
