@@ -1,4 +1,3 @@
-## as Documentation
 
 ## PROJECT INI SETTINGS
 
