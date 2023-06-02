@@ -1,4 +1,6 @@
 # VIRTUAL Board
+ST have too many microcontrolers, so use **STM32VIRTUAL** board and add the following settings to the Project INI
+The values can be found in the **makefile**
 
 ```ini
 ; VIRTUAL BOARD CONFIG
