@@ -4,7 +4,9 @@
 
 ## custom_name
 Change ELF, HEX, BIN filename<br>
-Default value: APPLICATION
+Default value: APPLICATION<br>
+
+**Default value mean Missing value**
 
 ## custom_linker
 Change Linker Script<br>
