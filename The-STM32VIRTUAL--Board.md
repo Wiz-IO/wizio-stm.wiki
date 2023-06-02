@@ -42,4 +42,4 @@ Chip FLASH size ( see LD script )
 ## TODO custom_openocd_target = ?
 ## TODO custom_svd_path = ?
 
-## [EXAMPLE](https://github.com/Wiz-IO/wizio-stm/tree/main/examples/TEST-VIRTUAL)
+## [EXAMPLE](https://github.com/Wiz-IO/wizio-stm/blob/main/examples/TEST-VIRTUAL/platformio.ini#L16)
