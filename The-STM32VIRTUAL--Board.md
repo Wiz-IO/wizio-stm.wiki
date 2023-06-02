@@ -46,4 +46,6 @@ Chip FLASH size ( see LD script )
 ## TODO custom_svd_path
 ## TODO custom_jlink_device
 
+<hr>
+
 ## [EXAMPLE](https://github.com/Wiz-IO/wizio-stm/blob/main/examples/TEST-VIRTUAL/platformio.ini#L16)
