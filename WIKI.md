@@ -1,4 +1,4 @@
-## Welcome to the wizio-stm wiki!
+## as Documentation
 
 ## custom_name
 Change ELF, HEX, BIN name<br>default APPLICATION
