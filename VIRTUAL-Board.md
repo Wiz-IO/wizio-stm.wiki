@@ -21,6 +21,6 @@ custom_subsection + xx_HAL_Driver = [STM32F1xx_HAL_Driver](https://github.com/Wi
 used to enable HAL Driver = **-D STM32F100xB**
 
 ## custom_mcu          = STM32F100RBTx
-
+used to select tlinker script<br>
 
 ## custom_cortex       = -mcpu=cortex-m3, -mthumb
