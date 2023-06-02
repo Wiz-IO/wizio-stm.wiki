@@ -32,7 +32,7 @@ Used to select Linker Script<br>
 
 ## custom_cortex       = -mcpu=cortex-m3, -mthumb
 Separated by a comma<br>
-including setting for float point core as **-mfpu=fpv4-sp-d16, -mfloat-abi=hard** ... etc if exists
+Including setting for float point core as **-mfpu=fpv4-sp-d16, -mfloat-abi=hard** ... etc if exists
 
 ## custom_ram_size     = 8192
 Chip RAM size ( see LD script ) <br> Default 0
