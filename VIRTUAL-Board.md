@@ -32,3 +32,7 @@ including setting for float point core as **-mfpu=fpv4-sp-d16, -mfloat-abi=hard*
 Chip RAM size (see LD script ) 
 ## custom_rom_size     = 131072
 Chip FLASH size (see LD script ) 
+
+## TODO custom_jlink_device = ?
+## TODO custom_openocd_target = ?
+## TODO custom_svd_path = ?
