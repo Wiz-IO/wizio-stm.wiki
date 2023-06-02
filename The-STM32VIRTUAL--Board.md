@@ -6,17 +6,17 @@ _The values can be found in the CubeMX **makefile** & **linker script**_ <br>
 ## Project INI Example
 ```ini
 ; VIRTUAL BOARD CONFIG
-custom_section      = STM32F1
-custom_subsection   = STM32F100xB
-custom_mcu          = STM32F100RBTx
-custom_cortex       = -mcpu=cortex-m3, -mthumb
+custom_section          = STM32F1
+custom_subsection       = STM32F100xB
+custom_mcu              = STM32F100RBTx
+custom_cortex           = -mcpu=cortex-m3, -mthumb ; and FPU is exists
 
-custom_ram_size     = 8192
-custom_rom_size     = 131072
+custom_ram_size         = 8192
+custom_rom_size         = 131072
 
-;custom_openocd_target = TODO
-;custom_svd_path       = TODO
-;custom_jlink_device   = TODO
+;custom_openocd_target  = TODO
+;custom_svd_path        = TODO
+;custom_jlink_device    = TODO
 ```
 
 ## custom_section      = STM32F1
