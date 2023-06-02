@@ -6,7 +6,7 @@
 Change ELF, HEX, BIN filename<br>
 Default value: APPLICATION<br>
 
-**Default value mean Missing value**
+**_Default value mean Missing value_**
 
 ## custom_linker
 Change Linker Script<br>
