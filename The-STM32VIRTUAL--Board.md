@@ -35,7 +35,7 @@ Chip RAM size ( see LD script )
 ## custom_rom_size     = 131072
 Chip FLASH size ( see LD script ) 
 
-
+<hr>
 ## TODO custom_jlink_device = ?
 ## TODO custom_openocd_target = ?
 ## TODO custom_svd_path = ?
