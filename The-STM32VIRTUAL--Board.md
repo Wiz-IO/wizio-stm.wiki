@@ -1,7 +1,7 @@
 
 ST have too many microcontrolers, so use **STM32VIRTUAL** Board if I don't have predefined boards<br>
 and add the following settings to the **Project INI**<br>
-_The values can be found in the **makefile** and the linker script_
+_The values can be found in the **makefile** and the **linker script**_
 
 ```ini
 ; VIRTUAL BOARD CONFIG
