@@ -36,6 +36,7 @@ Chip RAM size ( see LD script )
 Chip FLASH size ( see LD script ) 
 
 <hr>
+
 ## TODO custom_jlink_device = ?
 ## TODO custom_openocd_target = ?
 ## TODO custom_svd_path = ?
