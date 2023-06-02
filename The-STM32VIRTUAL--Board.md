@@ -3,7 +3,7 @@ ST have too many microcontrolers, so use **STM32VIRTUAL** Board if I don't have 
 and add the following settings to the **Project INI**<br>
 _The values can be found in the CubeMX **makefile** & **linker script**_ <br>
 
-**Project INI Example**
+## Project INI Example
 ```ini
 ; VIRTUAL BOARD CONFIG
 custom_section      = STM32F1
