@@ -1,5 +1,5 @@
 # VIRTUAL Board
-ST have too many microcontrolers, so use **STM32VIRTUAL** board and add the following settings to the Project INI
+ST have too many microcontrolers, so use **STM32VIRTUAL** board and add the following settings to the Project INI<br>
 The values can be found in the **makefile** and the linker script
 
 ```ini
