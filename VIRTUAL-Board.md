@@ -28,7 +28,7 @@ Used to select Linker Script<br>
 Separated by a comma<br>
 including setting for float point core as **-mfpu=fpv4-sp-d16, -mfloat-abi=hard** ... etc if exists
 
-# custom_ram_size     = 8192
+## custom_ram_size     = 8192
 Chip RAM size (see LD script ) 
-# custom_rom_size     = 131072
+## custom_rom_size     = 131072
 Chip FLASH size (see LD script ) 
