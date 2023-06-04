@@ -1,9 +1,8 @@
 
 # INI SETTINGS
-The usual
+The usual...
 
 ## [PlatformIO Documentation](https://docs.platformio.org/en/latest/)
-The usual
 ```ini
 ...
 
