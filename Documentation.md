@@ -19,6 +19,8 @@ extra_scripts = extra_script.py
 ```
 <hr>
 
+# CUSTOMISE
+
 ## custom_name
 Change ELF, HEX, BIN filename<br>
 Default value: APPLICATION<br>
