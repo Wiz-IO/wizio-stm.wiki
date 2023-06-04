@@ -1,6 +1,6 @@
 
 # INI SETTINGS
-Common ( optional  ) Settings
+The usual
 
 ## [PlatformIO Documentation](https://docs.platformio.org/en/latest/)
 The usual
@@ -20,6 +20,7 @@ extra_scripts = extra_script.py
 <hr>
 
 # CUSTOMISE
+Common ( optional  ) Settings
 
 ## custom_name
 Change ELF, HEX, BIN filename<br>
