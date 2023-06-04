@@ -2,7 +2,7 @@
 ## PROJECT INI SETTINGS
 Common ( optional  ) Settings
 
-[PlatformIO Documentation](https://docs.platformio.org/en/latest/)
+## [PlatformIO Documentation](https://docs.platformio.org/en/latest/)
 
 ## custom_name
 Change ELF, HEX, BIN filename<br>
