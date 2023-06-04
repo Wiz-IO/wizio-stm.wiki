@@ -1,5 +1,5 @@
 
-## PROJECT INI SETTINGS
+# INI SETTINGS
 Common ( optional  ) Settings
 
 ## [PlatformIO Documentation](https://docs.platformio.org/en/latest/)
