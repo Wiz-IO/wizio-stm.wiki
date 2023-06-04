@@ -3,6 +3,21 @@
 Common ( optional  ) Settings
 
 ## [PlatformIO Documentation](https://docs.platformio.org/en/latest/)
+The usual
+```ini
+...
+
+build_flags = -DNAME=HELLO
+
+monitor_speed = 115200
+
+lib_deps = BlahBlah
+
+extra_scripts = extra_script.py
+
+...
+```
+<hr>
 
 ## custom_name
 Change ELF, HEX, BIN filename<br>
