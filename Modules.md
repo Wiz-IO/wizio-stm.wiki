@@ -4,8 +4,8 @@
 Simple add folder with source code for compilation
 ```ini
 custom_folder = 
-       some_folder        ; from project root or 
-       $PROJECT_DIR/blah  ; or
+       some_folder        ; from project root, or 
+       $PROJECT_DIR/blah  ; or project root, or
        source/folder/path ; from wherever
 ```
 
