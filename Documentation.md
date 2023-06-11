@@ -34,12 +34,12 @@ Default value: Project/stm/xxxxx_FLASH.ld
 ## custom_optimization
 Default value: -Os
 
-## custom_STM32CP ( uploader )
+## custom_stm32cp ( uploader )
 Change path to STM32_Programmer_CLI (exe)<br>
 Default value: C:/Program Files/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin/STM32_Programmer_CLI
 <br>is selected with **upload_protocol = stlink** ( Default value )
 
-## custom_STM32LC ( uploader )
+## custom_stm32lc ( uploader )
 Change path to ST-LINK_CLI (exe)<br>
 Default value: C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/ST-LINK_CLI
 <br>is selected with **upload_protocol = stlinkv1**
